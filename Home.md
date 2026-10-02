@@ -8,12 +8,12 @@
 
 Everything you need to install TapDeck, connect your phone and build your controls.
 
-**[Download Mac preview](https://github.com/wakeupbrk/TapDeck/releases/download/v0.3.2-security.1/TapDeck-0.3.2-Mac.dmg)** · [Start here](https://github.com/wakeupbrk/TapDeck/wiki/Getting-started) · [Get help](https://github.com/wakeupbrk/TapDeck/wiki/Support)
+**[Download Mac preview](https://github.com/wakeupbrk/TapDeck/releases/download/v0.3.3/TapDeck-0.3.3-Mac.dmg)** · [Start here](https://github.com/wakeupbrk/TapDeck/wiki/Getting-started) · [Get help](https://github.com/wakeupbrk/TapDeck/wiki/Support)
 
 </div>
 
 > [!IMPORTANT]
-> **Current preview: 0.3.2.** macOS 14+, Apple silicon and Intel. Seven-day trial; internet access on both devices. The app is ad hoc signed and unnotarized, so Gatekeeper may block it. Paid licenses are not available.
+> **Current preview: 0.3.3.** macOS 14+, Apple silicon and Intel. Seven-day trial; internet access on both devices. The app is ad hoc signed and unnotarized, so Gatekeeper may block it. Paid licenses are not available.
 
 ## Find what you need
 
@@ -31,13 +31,13 @@ Everything you need to install TapDeck, connect your phone and build your contro
 
 1. Install the Mac preview and start or resume its seven-day trial.
 2. Scan the Mac’s QR with your phone’s Camera and approve the browser on the Mac.
-3. Use **Customize** on the Mac to create controls. Tap them from your phone browser.
+3. Click a button to edit it. **Test** runs it on your Mac. Drop an app onto the deck, or use **Add** for a website, file, keyboard command, or Shortcut. Tap the controls from your phone browser.
 
 No phone app or TapDeck account is required. Keep the Mac awake with TapDeck running. Opening the controller website alone shows instructions; your Mac’s QR supplies the invitation.
 
 ## Upgrading?
 
-Install **0.3.2** and refresh your browser or Home Screen controller. Older Mac builds cannot reconnect to the updated relay. Saved pairing and the original trial expiry are retained; reinstalling does not restart the trial.
+Install **0.3.3** and replace the app in Applications. A 0.3.2 Mac app still connects. Builds older than 0.3.2 cannot reconnect. Saved pairing and the original trial expiry are retained; reinstalling does not restart the trial. This Mac update does not require a phone refresh.
 
 ## A guide, not the app source
 

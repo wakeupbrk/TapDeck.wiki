@@ -22,6 +22,6 @@ Use [GitHub private vulnerability reporting](https://github.com/wakeupbrk/TapDec
 
 ## Preview limitations
 
-The 0.3.3 Mac preview is ad hoc signed and unnotarized. A 0.3.2 Mac app still connects. Builds earlier than 0.3.2 cannot reconnect after the security handshake update. Developer ID signing, notarization, clean-Mac installation, physical Safari/Home Screen acceptance and independent security review remain before wider production distribution. Passing automated checks does not establish that the app is vulnerability-free.
+The 0.3.4 Mac preview is ad hoc signed and unnotarized. A 0.3.2 Mac app still connects. Builds earlier than 0.3.2 cannot reconnect after the security handshake update. Developer ID signing, notarization, clean-Mac installation, physical Safari/Home Screen acceptance and independent security review remain before wider production distribution. Passing automated checks does not establish that the app is vulnerability-free.
 
 [Security policy](https://github.com/wakeupbrk/TapDeck/blob/main/SECURITY.md) · [Release status](https://github.com/wakeupbrk/TapDeck/wiki/Releases#current-release-status)

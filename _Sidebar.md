@@ -20,7 +20,7 @@
 
 ---
 
-**[Download 0.3.3 preview](https://github.com/wakeupbrk/TapDeck/releases/tag/v0.3.3)**
+**[Download 0.3.4 preview](https://github.com/wakeupbrk/TapDeck/releases/tag/v0.3.4)**
 
 macOS 14+ · Seven-day trial
 

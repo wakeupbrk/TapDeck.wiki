@@ -1,6 +1,6 @@
 # Get help with TapDeck
 
-[← TapDeck](https://github.com/wakeupbrk/TapDeck/wiki/Home) · [Setup](https://github.com/wakeupbrk/TapDeck/wiki/Getting-started) · [Troubleshooting](https://github.com/wakeupbrk/TapDeck/wiki/Troubleshooting) · [FAQ](https://github.com/wakeupbrk/TapDeck/wiki/FAQ)
+[← TapDeck](https://github.com/wakeupbrk/TapDeck/wiki/Home) · [Wiki help center](https://github.com/wakeupbrk/TapDeck/wiki) · [Setup](https://github.com/wakeupbrk/TapDeck/wiki/Getting-started) · [Troubleshooting](https://github.com/wakeupbrk/TapDeck/wiki/Troubleshooting) · [FAQ](https://github.com/wakeupbrk/TapDeck/wiki/FAQ)
 
 | You need… | Best place |
 | --- | --- |
@@ -8,11 +8,11 @@
 | To report a problem | [Bug report form](https://github.com/wakeupbrk/TapDeck/issues/new?template=bug_report.yml) |
 | To suggest an improvement | [Feature request form](https://github.com/wakeupbrk/TapDeck/issues/new?template=feature_request.yml) |
 | To ask a usage or privacy question | [Question form](https://github.com/wakeupbrk/TapDeck/issues/new?template=question.yml) |
-| To report a vulnerability | [Private security reporting](https://github.com/wakeupbrk/TapDeck/blob/main/SECURITY.md) |
+| To report a vulnerability | [Private security reporting](https://github.com/wakeupbrk/TapDeck/wiki/Security-and-privacy) |
 
 ## Before reporting a bug
 
-Use the current **0.3.4** Mac preview. A 0.3.2 app still connects; refresh the phone controller after a relay change. Check the troubleshooting guide, then [search existing issues](https://github.com/wakeupbrk/TapDeck/issues) for the same problem.
+Use the current **0.3.7** Mac preview. A 0.3.2 app still connects; refresh the phone controller after a relay change. Check the troubleshooting guide, then [search existing issues](https://github.com/wakeupbrk/TapDeck/issues) for the same problem.
 
 Include the app/macOS version, phone/browser version, what you expected and a short set of reproduction steps. Share only screenshots or diagnostics you have checked for personal information.
 
@@ -22,4 +22,4 @@ This is a small preview project; no response-time or feature-delivery deadline i
 
 ---
 
-Maintained guide: [view the repository version](https://github.com/wakeupbrk/TapDeck/blob/main/SUPPORT.md). Preview version: **0.3.4**.
+Maintained guide: [view the repository version](https://github.com/wakeupbrk/TapDeck/blob/main/SUPPORT.md). Preview version: **0.3.7**.

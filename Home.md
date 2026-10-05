@@ -8,15 +8,15 @@
 
 Everything you need to install TapDeck, connect your phone and build your controls.
 
-**[Download Mac preview](https://github.com/wakeupbrk/TapDeck/releases/download/v0.3.4/TapDeck-0.3.4-Mac.dmg)** · [Start here](https://github.com/wakeupbrk/TapDeck/wiki/Getting-started) · [Get help](https://github.com/wakeupbrk/TapDeck/wiki/Support)
+**[Download Mac preview](https://github.com/wakeupbrk/TapDeck/releases/download/v0.3.7/TapDeck-0.3.7-Mac.dmg)** · [Start here](https://github.com/wakeupbrk/TapDeck/wiki/Getting-started) · [Get help](https://github.com/wakeupbrk/TapDeck/wiki/Support)
 
 </div>
 
 > [!IMPORTANT]
-> **Current preview: 0.3.4.** macOS 14+, Apple silicon and Intel. Seven-day trial; internet access on both devices. The app is ad hoc signed and unnotarized, so Gatekeeper may block it. Paid licenses are not available.
+> **Current preview: 0.3.7.** macOS 14+, Apple silicon and Intel. Seven-day trial; internet access on both devices. The app is ad hoc signed and unnotarized, so Gatekeeper may block it. Paid licenses are not available.
 
 > [!TIP]
-> **Using an older version? Update to 0.3.4.** Quit TapDeck, install the new DMG and replace the app in Applications, then refresh Safari/Home Screen. Saved pairing and the original trial expiry are retained.
+> **Using an older version? Update to 0.3.7.** Quit TapDeck, install the new DMG and replace the app in Applications, then refresh Safari/Home Screen. Your deck and original trial expiry are retained. Preview updates may require re-pairing and refreshing Accessibility permission.
 
 ## Find what you need
 
@@ -40,7 +40,7 @@ No phone app or TapDeck account is required. Keep the Mac awake with TapDeck run
 
 ## Upgrading?
 
-Install **0.3.4** and replace the app in Applications. A 0.3.2 Mac app still connects. Builds older than 0.3.2 cannot reconnect. Saved pairing and the original trial expiry are retained; reinstalling does not restart the trial. Refresh Safari or the Home Screen controller after upgrading to load the matching phone improvements.
+Install **0.3.7** and replace the app in Applications. A 0.3.2 Mac app still connects. Builds older than 0.3.2 cannot reconnect. Your deck and original trial expiry are retained; reinstalling does not restart the trial. Preview updates may require re-pairing and refreshing Accessibility permission. Refresh Safari or the Home Screen controller after upgrading to load the matching phone improvements.
 
 ## A guide, not the app source
 
